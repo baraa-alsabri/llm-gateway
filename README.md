@@ -1,4 +1,5 @@
 # LLM Gateway
+<img width="1572" height="1022" alt="digram" src="https://github.com/user-attachments/assets/5dbfc4d9-8133-4a84-8d12-f5e15531c57e" />
 
 FastAPI gateway for routing user API keys to provider master keys, with admin
 management, usage limits, request logs, a terminal CLI, and production Docker
